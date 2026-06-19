@@ -1,6 +1,6 @@
 # ListingStream
 
-** *Let Your Listing Do More.* **
+**Let Your Listing Do More.**
 
 ListingStream is a modular, AGPL-3.0+ licensed, AI-powered visual commerce platform that enables compliant product placement within photographs while preserving image integrity. Designed with a compliance-first architecture, ListingStream combines artificial intelligence, real-time legal intelligence, mandatory human-in-the-loop approval, and immutable audit logging to create a trusted platform for monetizing visual media across real estate and virtually any other industry.
 
