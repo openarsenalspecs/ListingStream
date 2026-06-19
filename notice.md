@@ -5,7 +5,7 @@
 ### Contributors
 This file tracks contributors and their specific contributions to the project.
 
-- **Roxanne Ardary**, **[roxanneardary.com](https://www.roxanneardary.com/)** – June 19, 2026 
+- **Roxanne Ardary**, **[roxanneardary.com](https://www.roxanneardary.com/)** – June 19, 2026   
 Created the repository for ListingStream. Designed the compliance-first AI architecture for pixel-immutable product placement and human-in-the-loop approval system.
 
 - **[Add other contributors here]** – [Date]  
