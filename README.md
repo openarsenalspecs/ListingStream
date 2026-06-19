@@ -1,93 +1,361 @@
 # ListingStream
 
+*Let Your Listing Do More.*
 
+ListingStream is a modular, AGPL-3.0+ licensed, AI-powered visual commerce platform that enables compliant product placement within photographs while preserving image integrity. Designed with a compliance-first architecture, ListingStream combines artificial intelligence, real-time legal intelligence, mandatory human-in-the-loop approval, and immutable audit logging to create a trusted platform for monetizing visual media across real estate and virtually any other industry.
 
-## Getting started
+Unlike traditional AI image generation tools, ListingStream uses a constraint-based compositing engine that preserves all original pixels outside approved insertion regions. AI determines the optimal placement location, while a pixel integrity firewall guarantees that the original photograph remains unchanged everywhere except the approved insertion area.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+The platform was originally designed for real estate listing photography, allowing homeowners and listing agents to generate advertising revenue through carefully placed, agent-approved product placements. Its modular architecture allows the same technology to be adapted for hospitality, retail, automotive, education, commercial property, tourism, and other industries through configurable domain plugins.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+---
 
-## Add your files
+# Core Features
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+## AI-Assisted Product Placement
+- AI identifies optimal product placement locations within photographs.
+- Constraint-based placement without modifying structural elements.
+- Intelligent positioning based on visibility, balance, and realism.
+- Supports advertiser-defined placement rules.
+- Multi-industry placement intelligence.
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/Roxanne_Ardary/listingstream.git
-git branch -M main
-git push -uf origin main
-```
+---
 
-## Integrate with your tools
+## Pixel-Perfect Compositing Engine
+- Preserves every original pixel outside the insertion mask.
+- No generative reconstruction of the photograph.
+- Localized perspective correction.
+- Localized shadow generation.
+- Localized occlusion handling.
+- Automatic rejection of invalid renders.
 
-* [Set up project integrations](https://gitlab.com/Roxanne_Ardary/listingstream/-/settings/integrations)
+---
 
-## Collaborate with your team
+## Scene Understanding AI
+- Surface detection.
+- Depth estimation.
+- Perspective reconstruction.
+- Camera angle analysis.
+- Spatial mapping.
+- Room and object classification.
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+---
 
-## Test and Deploy
+## Product Asset Library
+- Advertiser product catalog management.
+- Multi-angle product assets.
+- Material property metadata.
+- Physical dimension metadata.
+- Product version management.
+- Optional 3D asset support.
 
-Use the built-in continuous integration in GitLab.
+---
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+## Placement Decision Engine
+- Visibility scoring.
+- Surface suitability analysis.
+- Buyer attention heatmaps.
+- Obstruction avoidance.
+- Compliance-aware placement recommendations.
+- Context-aware positioning.
 
-***
+---
 
-# Editing this README
+# Human-in-the-Loop (HITL)
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## Mandatory Human Approval
+- Licensed human approval required before publication.
+- Per-image approval.
+- Per-image rejection.
+- Request modifications.
+- Final listing certification.
+- No AI-only publishing.
 
-## Suggestions for a good README
+---
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+## Human-In-The-Loop Enforcement
+- Workflow locking until human approval.
+- Immutable approval events.
+- Digital approval history.
+- Human authorization required before export.
+- Cryptographically verifiable approval records.
 
-## Name
-Choose a self-explaining name for your project.
+---
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+# Explainability Layer
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+## Placement Reasoning Engine
+Every AI decision includes:
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+- Why the location was selected.
+- Why the placement complies with platform rules.
+- Why the product was selected.
+- Visibility score explanation.
+- Compliance explanation.
+- Confidence scoring.
+- Human-readable reasoning.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+---
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+## AI Decision Transparency
+- Placement scoring breakdown.
+- Compliance justification.
+- Product suitability explanation.
+- Surface compatibility explanation.
+- Audit-ready reasoning logs.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+---
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+# MLS Compliance System
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+## Compliance Protection
+- Structural integrity protection.
+- Non-conveying object enforcement.
+- Misrepresentation prevention.
+- Disclosure generation.
+- Jurisdiction-aware compliance.
+- MLS export validation.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+---
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+## Dual Export Mode
+- MLS-compliant image set.
+- Marketing image set.
+- Social media export.
+- Video marketing export.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+---
 
-## License
-For open source projects, say how it is licensed.
+# Legal Intelligence
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+## LexStream AI
+- Real-time legal monitoring.
+- Advertising regulation tracking.
+- Real estate law updates.
+- Industry-specific compliance.
+- Jurisdiction-aware rule enforcement.
+- Automated policy interpretation.
+
+---
+
+## Compliance Enforcement
+- Rule engine.
+- Regulatory alerts.
+- Automated compliance validation.
+- Dynamic disclosure generation.
+- Legal conflict detection.
+
+---
+
+# Audit & Transparency
+
+## Immutable Audit Ledger
+- Original image hashing.
+- Placement history.
+- Approval history.
+- Version history.
+- Export history.
+- System version tracking.
+- Tamper-evident records.
+
+---
+
+## Pixel Integrity Firewall
+- Pixel comparison validation.
+- Zero modification verification outside insertion regions.
+- Structural integrity verification.
+- Automatic render rejection.
+- Compliance certification.
+
+---
+
+# Versioned Listing System
+
+## Listing Version Control
+Every listing is versioned throughout its lifecycle.
+
+Examples include:
+
+- Original upload
+- AI draft
+- Human-reviewed version
+- Certified version
+- Marketing version
+- Campaign version
+
+### Features
+- Complete version history.
+- Rollback support.
+- Side-by-side comparisons.
+- Audit-ready change tracking.
+- Version certification.
+- Historical recovery.
+
+---
+
+# Revenue & Monetization
+
+## Advertising Campaign Engine
+- Product placement campaigns.
+- Brand targeting.
+- Industry targeting.
+- Campaign management.
+- Campaign analytics.
+
+---
+
+## Revenue Distribution
+- Configurable revenue sharing.
+- Automated payout calculations.
+- Homeowner participation.
+- Listing agent participation.
+- Campaign reporting.
+- Revenue analytics.
+
+---
+
+## Revenue Optimization AI
+- Predicts highest-performing placement locations.
+- Optimizes advertising value.
+- Scores premium listing opportunities.
+- Estimates campaign performance.
+- Dynamic placement recommendations.
+- Revenue forecasting.
+
+---
+
+# Fraud & Misuse Detection
+
+## Integrity Watchdog
+- Detects unauthorized edits.
+- Detects workflow bypass attempts.
+- Detects compliance violations.
+- Detects suspicious advertiser activity.
+- Detects abnormal approval behavior.
+- Detects tampered exports.
+
+---
+
+## Trust & Risk Analysis
+- Advertiser trust scoring.
+- Placement anomaly detection.
+- Compliance risk scoring.
+- Audit consistency verification.
+- Platform integrity monitoring.
+
+---
+
+# Export & Distribution
+
+## Export Engine
+- MLS-ready exports.
+- Marketing exports.
+- Carousel generation.
+- Social media packages.
+- Video tour generation.
+- Structured metadata exports.
+
+---
+
+# Agent Dashboard
+
+- Side-by-side image comparison.
+- Placement review interface.
+- Explainability dashboard.
+- Compliance warnings.
+- Human approval workflow.
+- Listing certification.
+- Audit review tools.
+
+---
+
+# Multi-Industry Platform
+
+## Domain Plugin Framework
+
+Supports configurable deployments for:
+
+- Real Estate
+- Hospitality
+- Retail
+- Automotive
+- Commercial Property
+- Tourism
+- Education
+- Manufacturing
+- Healthcare
+- Entertainment
+- Government
+- Additional industries through modular plugins
+
+---
+
+# Security
+
+- End-to-end encryption.
+- Role-based access control.
+- Secure authentication.
+- Signed approvals.
+- Secure API authentication.
+- Immutable audit logging.
+
+---
+
+# Modular Architecture
+
+ListingStream is built as a fully modular platform with independently deployable services.
+
+Modules include:
+
+- Core Ingest
+- Scene AI
+- Placement Engine
+- Product Library
+- Render Engine
+- Pixel Integrity Firewall
+- Human-in-the-Loop Gate
+- LexStream AI
+- Explainability Engine
+- Version Management
+- Audit Ledger
+- Revenue Optimization AI
+- Fraud Detection
+- Export Service
+- Domain Framework
+- API Gateway
+- Administration Portal
+- Analytics Dashboard
+
+---
+
+# Technology Goals
+
+- Fully open source under AGPL-3.0+.
+- Hosted on GitLab.
+- API-first architecture.
+- Modular microservice design.
+- Multi-industry extensibility.
+- Real-time legal intelligence.
+- Human-in-the-loop enforcement.
+- Pixel-preserving rendering.
+- Explainable AI.
+- Enterprise scalability.
+
+---
+
+## License & Notice Requirements
+
+ListingStream is released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
+By contributing to this project, you agree that your contributions will also be released under this license.
+
+Please note the following:
+
+- All contributions must comply with the **AGPL-3.0+** terms.
+- Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:
+  **Roxanne Ardary** and **https://www.roxanneardary.com/**.
+- The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.
+  Any update that adds new contributors or modifies attribution should also update `notice.md`.
+- When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
+- Network-deployed versions of this software must also remain fully AGPL-3.0+ compliant, including exposure of source code modifications when applicable under the license.
+
+For full legal details, please refer to the AGPL-3.0+ license and the project's `notice.md` file.
